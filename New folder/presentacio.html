@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Presentació - Roger Garcia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-presentacio">
+    <header>
+        <a href="index.html"><img src="https://www.pngkey.com/png/full/347-3471821_life-is-strange-lockglyph-animation-action-will-have.png" alt="Logo Life is Strange" class="logo"></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">1. Introducció</a></li>
+                <li><a href="presentacio.html">2. Presentació</a></li>
+                <li><a href="moment.html">3. Moment Actual</a></li>
+                <li><a href="potencial.html">4. Metes</a></li>
+                <li><a href="ecosistema.html">5. Ecosistema</a></li>
+                <li><a href="identitat.html">6. Marca Personal</a></li>
+                <li><a href="conclusio.html">7. Conclusió</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>2. Presentació</h1>
+        <h2>2.1. Qui soc?</h2>
+        <p>Abans de seguir amb aquest treball, falta una presentació. Bon dia, soc el Roger García, tinc 18 anys i sóc de Reus. He viscut tota la meva vida alli amb la meva germana i amb els meus dos pares. Al llarg de la meva vida he cursat batxillerat científic-natural i actualment estudiant administració de sistemes i xarxes orientat en ciberseguretat.</p>
+        <p>Soc una persona a la que li agrada fer coses molt diferents com bé ve a ser dibuixar, pintar, jugar videojocs, veure obres audiovisuals, la música, la política... Entre d'altres. Tobo que podría definirme ben bé com una persona curiosa que sempre te ganes de culturitzar-se i aprendre més del mon actual, futur i passat. Per això és una raó per la que em vaig facilitar al batxillerat científic, m'agrada entendre el funcionament del mon.</p>
+        <p>A més, com a persona, crec que hem podria definir com una persona social i ben bé empatica, encara que amb els meus defectes. Crec que sóc una persona que podría estar envoltada de persones 24 hores al dia sense cansarme i estar tot el dia amb elles, sense necessitat de parlar necessàriament. Una persona amb una bateria social resistent si ho voleu veure així. També em considero una persona bastant empática, encara que a vegades cometen errors amb gent, pero intentant corregir la majoria d'aquests per que les altres persones es sentin el més còmodes posibles amb mi i amb la meva companyonia.</p>
+        <p>També, encara que no ho pugui semblar a primera vista, soc una persona a la que li importa molt tot i em considero una que es curra moltissim tot el que li agrada. Ja sigui una petita cosa com un dibuix qualsevol o vingui a ser una cosa més gran com és aquest cicle m'ho curro molt. Soc una persona molt treballadora que tampa aquesta capa de interés cap a el que de veritat m'apassiona amb una mica de passotisme per no mostrar-me vulnerable.</p>
+        <p>Parlant d'aspecte laboral, mai he tingut un treball dels meus somnis, no tinc el que es podria dir com una "vocació". De petit sempre vaig voler ser astronauta, després bomber, químic... fins arribar on sóc avui en dia, pero la pregunta que rondina mes al meu cap es, que es lo que de veritat vull? Crec que totes aquestes característiques com a persona m'han portat a on sóc avui en dia en quan estudis, encara que no acabi d'encaixar amb com soc. Al llarg de la meva vida, crec que una de les característiques que més m'ha definit al llarg del temps es ser una persona creativa, per aquesta raó sempre he volgut estudiar coses orientades amb l'art. Pero degut a la inestabilitat economica que comporta això i com a persona a la que no li agrada molt aquesta, sempre he anat a per les meves segones opcions, ja sigui el científic en quant batxillerat o ciberseguretat al cicle. Això al llarg de la meva vida m'ha dificultat pensar en quina direcció laboral per que al final sempre acabo sentint que res em plenara de la mateixa manera pero almenys en "salvara" de aquesta ansietat de treballar en un treball artístic que no hem proporciona una inestabilitat.</p>
+        <p>Espero d'aquest treball treure el meu treball ideal o al menys, que podria fer, esta ber pensar en un futur estable encara que no tan bo, o hauria de perseguir els els meus somnis i viure amb ansietat. O qui sap, compaginar les dues. Llavors, encara que no hi estic segur de poder trobar una resposta, vull veure la llum al final del túnel amb aquest tema que rondina tant al meu cap al llarg de la meva vida.</p>
+        
+        <h2>2.2. Autoavaluació rubrica</h2>
+        <p>Durant l'autoevalucaico he volgut ser positiu, però no puc evitar ser realista, llavors tendeixo a ser una mica més sincer amb això. Aquí estar la que vaig fer el primer dia de classe d'aquest temari.</p>
+        <figure>
+            <img src="rubrica3.png" alt="Autoavaluació rubrica" />
+            <figcaption>Taula d'autoavaluació de rubrica.</figcaption>
+        </figure>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.body.classList.add('is-loaded');
+            document.querySelectorAll('a[href$=".html"]').forEach(function(link) {
+                link.addEventListener('click', function(event) {
+                    var href = this.getAttribute('href');
+                    if (!href || href.indexOf('#') === 0 || this.target === '_blank') return;
+                    event.preventDefault();
+                    document.body.classList.remove('is-loaded');
+                    document.body.classList.add('fade-out');
+                    setTimeout(function() { window.location.href = href; }, 250);
+                });
+            });
+        });
+    </script>
+    <div class="footer-nav">
+        <a href="index.html" class="btn">« Anterior</a>
+        <a href="moment.html" class="btn">Següent: Moment Actual »</a>
+    </div>
+</body>
+</html>

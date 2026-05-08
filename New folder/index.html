@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Introducció - Roger Garcia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://www.pngkey.com/png/full/347-3471821_life-is-strange-lockglyph-animation-action-will-have.png">
+</head>
+<body class="page-index">
+    <header>
+        <a href="index.html"><img src="https://www.pngkey.com/png/full/347-3471821_life-is-strange-lockglyph-animation-action-will-have.png" alt="Logo Life is Strange" class="logo"></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">1. Introducció</a></li>
+                <li><a href="presentacio.html">2. Presentació</a></li>
+                <li><a href="moment.html">3. Moment Actual</a></li>
+                <li><a href="potencial.html">4. Metes</a></li>
+                <li><a href="ecosistema.html">5. Ecosistema</a></li>
+                <li><a href="identitat.html">6. Marca Personal</a></li>
+                <li><a href="conclusio.html">7. Conclusió</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>1. Introducció</h1>
+        <figure>
+            <img src="cover.png" alt="Portada del projecte" />
+        </figure>
+        <p>Tractant d'un projecte sobre la vida laboral, m'espero una orientació. Des de petit he sigut una persona que no ha tingut un objectiu laboral específic, sempre he anat canviant, somiant i pensant en diferents treballs en els que hem puc veure. Astronauta, químic, artista... I han milers de mons en els que hem voldria especialitzar si la vida fos eterna, però a mida que creixes aprens que no ho pots fer tot a la vida i una orientació cap al que voldria dedicar gran part de la teva vida és important així que espero que aquest projecte em faciliti el que podria fer al futur.</p>
+        <p>No se com em pot ajudar aquest projecte perquè porto des de la ESO pensant que voldran fer amb la meva vida i al llarg d'aquesta, que es lo que realment pega amb mi? Així que molts d'aquests termes els coneixó i es un mon on hi estic molt ficat al final per la busqueda d'aquest constant "treball dels meus somnis". M'agradaria sortir d'aquí podent veure característiques que hem poden portar a fer el que m'agrada més enllà del meu títol acadèmic o la meva formació, lo cual es un tema en el que pensó diariament en que será de mí en un futur sense aquest.</p>
+        <p>Solc ser una persona molt positiva en la majoria d'aspectes de la meva vida i m'agrada veure sempre la bona cara de les coses o el got d'aigua mig ple. Pero la veritat que laboralment i en el meu futur sobre aquest, tinc una mentalitat molt més negativa de lo que m'agradaria. Ja sigui perquè pot ser acabo en un treball informàtic que no encaixa res en mi o perquè acabo en un treball d'artista en el que no cobrare, no em costa veure lo dolent en aquestes situacions. Així que espero que sobretot m'ajudi a veure una mica la llum al final del túnel en aquest aspecte i poder veure lo bo de el futur que escolleixi. Per últim espero que aquesta també sigui una oportunitat per veure totes les sortides i possibilitats que tinc estudiant diversos estudis per així finalment decidir-me i triar uns estudis que realment m'agradin i gaudeixi.</p>
+    </main>
+    <div class="footer-nav">
+        <span></span><a href="presentacio.html" class="btn">Següent: Presentació »</a>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.body.classList.add('is-loaded');
+            document.querySelectorAll('a[href$=".html"]').forEach(function(link) {
+                link.addEventListener('click', function(event) {
+                    var href = this.getAttribute('href');
+                    if (!href || href.indexOf('#') === 0 || this.target === '_blank') return;
+                    event.preventDefault();
+                    document.body.classList.remove('is-loaded');
+                    document.body.classList.add('fade-out');
+                    setTimeout(function() { window.location.href = href; }, 250);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

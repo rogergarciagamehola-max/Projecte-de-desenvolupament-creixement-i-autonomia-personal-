@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Moment Actual - Roger Garcia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-moment">
+    <header>
+        <a href="index.html"><img src="https://www.pngkey.com/png/full/347-3471821_life-is-strange-lockglyph-animation-action-will-have.png" alt="Logo Life is Strange" class="logo"></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">1. Introducció</a></li>
+                <li><a href="presentacio.html">2. Presentació</a></li>
+                <li><a href="moment.html">3. Moment Actual</a></li>
+                <li><a href="potencial.html">4. Metes</a></li>
+                <li><a href="ecosistema.html">5. Ecosistema</a></li>
+                <li><a href="identitat.html">6. Marca Personal</a></li>
+                <li><a href="conclusio.html">7. Conclusió</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>3. El meu moment actual</h1>
+        <h2>3.1. Els tres camins</h2>
+        <p>Aquí he fet una introspecció cap a que voldré fer en un futur i com ho visualitzo, en quins treballs i en quins aspectes hem veig més capaç d'acabar.</p>
+        <p><b>1. Treball com a administrador de xarxes/ expert en ciberseguretat:</b> Es el treball pel que he entrat a aquest cicle i be, encara que no sigui el treball dels meus somnis, es un que hem permetria cumplir molts altres per els seus altos sous i la poca quantitat de treball que solen haber en aquestes empreses. Aquest curs m'he adonat de la facilitat que tinc per aprendre sistemes informàtics i be, encara que m'he esforçat molt al llarg d'aquest curs acadèmic, he aconseguit complir molts objectius informàtics que no esperaba haber complit mai.</p>
+        <p><b>2. Formació artística:</b> Encara que la meva visió sobre l'art és probablement abandonarlo i concentrarme en un treball més relacionat cap a la informàtica per les seves grans sortides, sempre he tingut l'espina de: que pasaria si estudies art? Aquesta pregunta rondina molt pel meu cap, que si belles art, diseny grafic... pero el que mes passa pel meu cap es el disseny de moda. La seva poca accessibilitat d'universitats i el seu gran cost sempre han sigut dues raons per les que mai he seguit endavant amb aquest somni, pero, a futur, amb els diners que pugui estalviar treballant a un treball de ciberseguretat duran un parell d'any o tres, hem podria tirar a la piscina. Lo dolent a més, és la seva poca sortida laboral pero en aquest sentit, sempre tindre aquest "amortitzador" de la meva titulació en quan seguretat i podré tornar a la linea.</p>
+        <p><b>3. Formació informàtica:</b> Aquest és un camí en el que no solc pensar pero es una opció que se'm planteja al acabar aquest cicle formatiu i és anar a una universitat relacionada amb la informàtica i encara que no sigui la meva opció preferida, segueix sent una de les meves opcions més viables per tindre una bona vida amb un bon sou i una vida cómoda. Lo dificil seria que com a estudiant soc una mica desastre i l'universitat demanda moltes hores d'estudi així que no se que tant hem costaría formarme en aquests aspectes.</p>
+
+        <h2>3.2. Anàlisi sobre article</h2>
+        <p>Aquest article parla principalment sobre els riscos de la IA entorn la vida laboral. Parla sobre el que molts sabem, que és una eina que està aquí per quedar-se... sense la regulació necessària, els llocs de treball es començaran a buidar i sense consumidors no hi ha economia. A més, la quantitat de contaminació que genera la IA és enorme i totalment descontrolada.</p>
+        <p>He pensat en moltes coses després de llegir aquest article com, hauré de sobre formar-me per trobar un treball normal en un futur, o podré arribar a assentar-me en un abans que passi tot això. I bé, encara que pensi que pensi que arribaria, probablement em quedi sense feina relacionada amb la informàtica en menys de lo que penso i això em genera una mica d'ansietat.</p>
+        <figure>
+            <img src="ia_article.png" alt="Imatge relacionada amb l'anàlisi de l'article sobre IA" />
+            <figcaption>Anàlisi de l'article sobre intel·ligència artificial.</figcaption>
+        </figure>
+
+        <h2>3.3. Esquema d'aprenentatge</h2>
+        <p>Aquest és el meu esquema d'aprenentatge que he creat amb l'editor Canva. En aquest parlo de soft skill com bé venen a ser comunicació assertiva o gestió del temps. També les meves hard skills en les que incloc domini d'idiomes i programació o administració de sistemes. I per últim tame parlo sobre les human skills en les que inloc, Resiliència, Autoconeixement i Paciència / Tolerància a la frustració.</p>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.body.classList.add('is-loaded');
+            document.querySelectorAll('a[href$=".html"]').forEach(function(link) {
+                link.addEventListener('click', function(event) {
+                    var href = this.getAttribute('href');
+                    if (!href || href.indexOf('#') === 0 || this.target === '_blank') return;
+                    event.preventDefault();
+                    document.body.classList.remove('is-loaded');
+                    document.body.classList.add('fade-out');
+                    setTimeout(function() { window.location.href = href; }, 250);
+                });
+            });
+        });
+    </script>
+    <div class="footer-nav">
+        <a href="presentacio.html" class="btn">« Anterior</a>
+        <a href="potencial.html" class="btn">Següent: Metes »</a>
+    </div>
+</body>
+</html>

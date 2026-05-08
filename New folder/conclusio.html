@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8"><title>Conclusió - Roger Garcia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-conclusio dark-mode">
+    <header>
+        <a href="index.html"><img src="https://www.pngkey.com/png/full/347-3471821_life-is-strange-lockglyph-animation-action-will-have.png" alt="Logo Life is Strange" class="logo"></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">1. Introducció</a></li>
+                <li><a href="presentacio.html">2. Presentació</a></li>
+                <li><a href="moment.html">3. Moment Actual</a></li>
+                <li><a href="potencial.html">4. Metes</a></li>
+                <li><a href="ecosistema.html">5. Ecosistema</a></li>
+                <li><a href="identitat.html">6. Marca Personal</a></li>
+                <li><a href="conclusio.html">7. Conclusió</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>7. Conclusió</h1>
+        <p>Aquest projecte ha sigut una gran introspecció cap a mi mateix i encara que només haguí parlat de dues de les sortides que més m'he plantejat al llarg del temps, m'he estat plantejant moltes altres sortides i mirant molt el que em pot esperar. Em sembla molt interessant estar pensant en això, ja que l'entrada cap a aquest cicle va representar, per a mi mateix, un símbol de rendir-me en allò que m'agradava i pensar en què en un futur podria estudiar des d'art fins a altres aspectes que m'interessen com psicologia, audiovisuals, criminologia... em sorprèn en mi.</p>
+        <p>Crec que donar-li tantes voltes a aquestes coses forma part de ser una persona ansiosa a la qual li ha costat cinc anys de psicòleg parar una mica la ment per no estar una mica a 200 km/h durant tot el dia. Per aquesta ansietat ha tornat lleugerament, junt amb unes ganes de explorar i investigar diferents aspectes que mai vaig pensar en reprendre i es que, la vida no es un camí recte que em de seguir, sino un camí ple de corbes en el que no veiem el que hi ha després de la ultima volta i de alli ve aquesta ansietat, del desconeixement.</p>
+        <p>Trobo que la ansietat per no saber que hi ha a la volta de la cantonada es tan terrorífica com bonica, per que et fa apreciar la vola en la que et trobes de manera més intensa i sense mirar enrere pensant "tant de bo hagués..." ja que ho viu al dia. Hi han moltes coses d'aquest cicle que m'han portat a un espiral de "ho estic fent bé", però el viure el moment i no el demà, fins i tot en aquest cicle m'ha fet apreciar molt més el que tinc. I no només per estudis, els quals estic més satisfet que mai amb el meu exercici, sinó amb la gent que m'envolta. Nutrirme d'ells, de les seves diferències i imperfeccions i banyarme en les seves històries, sent una persona que ha estat 15 anys en la mateixa escola, ha sigut un exercici molt interessant.</p>
+        <p>Més que un treball per l'orientació en el futur, m'ha ajudat més que res a reflexionar sobre temes que tenia bloquejats, m'ha ajudat a apreciar una mica més les petites coses que existeixen a la vida d'un que no veiem a simple vista. I també m'ha ajudat molt a veure el meu potencial en aspectes en els que mai hagués pensat que tenia una oportunitat.</p>
+        <p>Honestament, si al principi m'hagués dit a mi mateix que no hagués complit els objectius pel meu treball de "trobar una resposta" m'hagués decepcionat bastant, pero, despres d'acabar aquest treball, trobo que és el millor resultat a que he pogut arribar. Considero que aquesta reflexió m'ha deixat moltes preguntes, i es que crec que és el meu resultat preferit, tornar a tindre aquesta curiositat per el que m'espera al meu futur, totes aquestes preguntes i tornar a practicar l'art de la curiositat pel que em pot deparar el futur.</p>
+        <p>Em quedo amb l'aprenentatge de mai tornar a deixar la curiositat a fora per que cregui que no puc ja que, sempre hi ha una miqueta de llum en cada cantonada.</p>
+    </main>
+    <div class="footer-nav">
+        <a href="identitat.html" class="btn">« Anterior</a><span></span>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.body.classList.add('is-loaded');
+            document.querySelectorAll('a[href$=".html"]').forEach(function(link) {
+                link.addEventListener('click', function(event) {
+                    var href = this.getAttribute('href');
+                    if (!href || href.indexOf('#') === 0 || this.target === '_blank') return;
+                    event.preventDefault();
+                    document.body.classList.remove('is-loaded');
+                    document.body.classList.add('fade-out');
+                    setTimeout(function() { window.location.href = href; }, 250);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

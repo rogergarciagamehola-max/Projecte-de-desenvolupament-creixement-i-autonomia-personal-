@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Principal - Roger Garcia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-index">
+    <header>
+        <a href="index.html"><img src="https://www.pngkey.com/png/full/347-3471821_life-is-strange-lockglyph-animation-action-will-have.png" alt="Logo Life is Strange" class="logo"></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Menú Principal</a></li>
+                <li><a href="presentacio.html">2. Presentació</a></li>
+                <li><a href="moment.html">3. Moment Actual</a></li>
+                <li><a href="potencial.html">4. Metes</a></li>
+                <li><a href="ecosistema.html">5. Ecosistema</a></li>
+                <li><a href="identitat.html">6. Marca Personal</a></li>
+                <li><a href="conclusio.html">7. Conclusió</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Menú Principal del Projecte</h1>
+        <p>Benvingut al meu projecte sobre orientació laboral i desenvolupament personal. Explora les diferents seccions per conèixer la meva història i reflexions.</p>
+        <div class="menu-grid">
+            <a href="presentacio.html" class="menu-item">
+                <div class="menu-thumb" style="background-image: url('https://static.wikia.nocookie.net/life-is-strange/images/5/52/Arcadia_Bay.jpg/revision/latest?cb=20150623212003');"></div>
+                <h3>2. Presentació</h3>
+                <p>Qui soc jo? Una introducció personal sobre la meva vida, interessos i trajectòria fins ara.</p>
+            </a>
+            <a href="moment.html" class="menu-item">
+                <div class="menu-thumb" style="background-image: url('https://images.steamusercontent.com/ugc/1477695790246349999/E516BA07E3C062E68203319813A971B697D55F2A/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false');"></div>
+                <h3>3. Moment Actual</h3>
+                <p>Reflexions sobre el meu moment actual, estudis i pensaments sobre el futur laboral.</p>
+            </a>
+            <a href="potencial.html" class="menu-item">
+                <div class="menu-thumb" style="background-image: url('https://leziak.com/images/arcadia-bay-sunset-740px.jpg');"></div>
+                <h3>4. Metes</h3>
+                <p>Les meves metes i objectius a curt i llarg termini, amb un mapa DAFO personal.</p>
+            </a>
+            <a href="ecosistema.html" class="menu-item">
+                <div class="menu-thumb" style="background-image: url('https://i.pinimg.com/736x/10/b1/d3/10b1d3ac51880dec1e8d69f05f4ff896.jpg');"></div>
+                <h3>5. Ecosistema</h3>
+                <p>L'ecosistema d'aprenentatge que m'envolta i com influeix en el meu desenvolupament.</p>
+            </a>
+            <a href="identitat.html" class="menu-item">
+                <div class="menu-thumb" style="background-image: url('https://pbs.twimg.com/media/CgY6IAlWcAAFQOg.jpg');"></div>
+                <h3>6. Marca Personal</h3>
+                <p>La meva marca personal, habilitats i com em presento al món professional.</p>
+            </a>
+            <a href="conclusio.html" class="menu-item">
+                <div class="menu-thumb" style="background-image: url('https://ritikgoesplaces.wordpress.com/wp-content/uploads/2018/10/ablandscape.jpg');"></div>
+                <h3>7. Conclusió</h3>
+                <p>Reflexions finals sobre el projecte i el que he après durant aquest procés.</p>
+            </a>
+        </div>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.body.classList.add('is-loaded');
+            document.querySelectorAll('a[href$=".html"]').forEach(function(link) {
+                link.addEventListener('click', function(event) {
+                    var href = this.getAttribute('href');
+                    if (!href || href.indexOf('#') === 0 || this.target === '_blank') return;
+                    event.preventDefault();
+                    document.body.classList.remove('is-loaded');
+                    document.body.classList.add('fade-out');
+                    setTimeout(function() { window.location.href = href; }, 250);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
